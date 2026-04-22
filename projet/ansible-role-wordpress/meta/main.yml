@@ -1,0 +1,13 @@
+#SPDX-License-Identifier: MIT-0
+galaxy_info:
+  author: lorenzosperisen
+  description: Role complet pour déployer WordPress sur Ubuntu et Rocky
+  license: MIT
+  min_ansible_version: 2.1
+  platforms:
+    - name: Ubuntu
+      versions: [all]
+    - name: EL (Rocky Linux)
+      versions: [8, 9]
+  galaxy_tags: [wordpress, lamp, mariadb, multi-os]
+dependencies: []
